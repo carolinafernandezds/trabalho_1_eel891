@@ -33,7 +33,7 @@ O fluxo de desenvolvimento foi estruturado com foco em reprodutibilidade, rigor 
 ├── requirements.txt          # Dependências Python
 ├── submissao_final.csv       # Previsões finais validadas
 ├── data/                     # Base de dados e dicionário de campos
-├── relatorio_latex/          # Relatório técnico completo em LaTeX e figuras exportadas
+├── trabalho1_eel891.pdf      # Relatório técnico completo em LaTeX 
 ```
 
 ## Tecnologias Utilizadas
